@@ -12,7 +12,7 @@ Setiap rekaman dapat diakses dan dibaca menurut urutannya
 `{`
 `FILE *PointerFile;`	
 	`//Input data karakter ke dalam file`
-	`PointerFile = fopen("Coba1a.TXT","at");
+	`PointerFile = fopen("Coba1a.TXT","at");`
 	`fputc('A',PointerFile);`
 	`fputc('I',PointerFile);`
 	`fputc('U',PointerFile);`
