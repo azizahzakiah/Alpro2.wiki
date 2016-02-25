@@ -1,4 +1,4 @@
-# Arsip sequential
+``# Arsip sequential
 
 ***
 
@@ -10,13 +10,13 @@ Setiap rekaman dapat diakses dan dibaca menurut urutannya
 `#include <stdlib.h> //untuk menggunakan fungsi exit()`
 `int main()`
 `{`
-`       FILE *PointerFile;`	
-	//Input data karakter ke dalam file
-	PointerFile = fopen("Coba1a.TXT","at");
-	fputc('A',PointerFile);
-	fputc('I',PointerFile);
-	fputc('U',PointerFile);
-	fputc('E',PointerFile);
-	fputc('O',PointerFile);
-	fclose(PointerFile);
-}
+`FILE *PointerFile;`	
+	`//Input data karakter ke dalam file`
+	`PointerFile = fopen("Coba1a.TXT","at");
+	`fputc('A',PointerFile);`
+	`fputc('I',PointerFile);`
+	`fputc('U',PointerFile);`
+	`fputc('E',PointerFile);`
+	`fputc('O',PointerFile);`
+	`fclose(PointerFile);`
+`}`
